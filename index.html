@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uday Majumder - Portfolio</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#3b82f6',secondary:'#1e40af'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body { font-family: 'Inter', sans-serif; }
+.skill-bar { transition: width 1s ease-in-out; }
+.hero-bg {
+background-image: url('https://readdy.ai/api/search-image?query=modern%20tech%20workspace%20with%20coding%20elements%2C%20clean%20minimalist%20design%2C%20soft%20blue%20and%20white%20gradient%20background%2C%20professional%20atmosphere%2C%20computer%20science%20student%20environment%2C%20contemporary%20office%20setup%20with%20natural%20lighting&width=1920&height=1080&seq=hero001&orientation=landscape');
+background-size: cover;
+background-position: center;
+}
+.section-padding { padding: 5rem 0; }
+.card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+</style>
+</head>
+<body class="bg-gray-50">
+<nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-gray-100">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex items-center justify-between h-16">
+<div class="text-xl font-bold text-gray-900">Uday Majumder</div>
+<div class="hidden md:flex space-x-8">
+<a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+<a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+<a href="#skills" class="text-gray-700 hover:text-primary transition-colors">Skills</a>
+<a href="#projects" class="text-gray-700 hover:text-primary transition-colors">Projects</a>
+<a href="#education" class="text-gray-700 hover:text-primary transition-colors">Education</a>
+<a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+</div>
+<button class="md:hidden w-6 h-6 flex items-center justify-center" id="mobile-menu-btn">
+<i class="ri-menu-line text-xl"></i>
+</button>
+</div>
+</div>
+</nav>
+<section id="home" class="hero-bg min-h-screen flex items-center relative">
+<div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10 w-full">
+<div class="flex flex-col md:flex-row items-center gap-12 max-w-5xl">
+<div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden flex-shrink-0 border-8 border-white shadow-2xl transform hover:scale-105 transition-transform duration-300">
+<img src="https://static.readdy.ai/image/09defcb33b1848897e043c9698f357c3/411c0a4c8021c54c7b2001950c0f0289.jfif" alt="Uday Majumder" class="w-full h-full object-cover">
+</div>
+<div class="text-center md:text-left">
+<h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
+Hi, I'm <span class="text-secondary">Uday Majumder</span>
+</h1>
+<p class="text-xl text-gray-600 mb-4">Computer Science Engineering Student</p>
+<p class="text-lg text-gray-500 mb-8">University of Asia Pacific</p>
+</div>
+</div>
+</div>
+</section>
+<section id="about" class="section-padding bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">About Me</h2>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">
+A passionate Computer Science Engineering student with a strong foundation in programming languages and database management.
+</p>
+</div>
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<div class="bg-gray-50 p-6 rounded-xl">
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Personal Information</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-user-line text-primary"></i>
+</div>
+<span class="text-gray-600">Age: 23 years old</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-phone-line text-primary"></i>
+</div>
+<span class="text-gray-600">01927375303</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-mail-line text-primary"></i>
+</div>
+<span class="text-gray-600">23101082@uap-bd.edu</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-graduation-cap-line text-primary"></i>
+</div>
+<span class="text-gray-600">University of Asia Pacific</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-primary/10 to-secondary/10 p-8 rounded-xl">
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Professional Summary</h3>
+<p class="text-gray-600 leading-relaxed mb-6">
+Dedicated Computer Science Engineering student with hands-on experience in multiple programming languages including C, C++, and Java. Passionate about software development and database management with practical project experience in pharmacy management systems and restaurant management solutions.
+</p>
+<div class="flex flex-wrap gap-3">
+<span class="bg-white px-3 py-1 rounded-full text-sm text-gray-700">Problem Solving</span>
+<span class="bg-white px-3 py-1 rounded-full text-sm text-gray-700">Software Development</span>
+<span class="bg-white px-3 py-1 rounded-full text-sm text-gray-700">Database Design</span>
+<span class="bg-white px-3 py-1 rounded-full text-sm text-gray-700">Team Collaboration</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="skills" class="section-padding bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Technical Skills</h2>
+<p class="text-lg text-gray-600">My proficiency in various programming languages and technologies</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-white p-8 rounded-xl shadow-sm card-hover">
+<h3 class="text-xl font-semibold text-gray-900 mb-6">Programming Languages</h3>
+<div class="space-y-6">
+<div class="skill-item">
+<div class="flex justify-between items-center mb-2">
+<span class="font-medium text-gray-700">C</span>
+<span class="text-sm text-gray-500">75%</span>
+</div>
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="skill-bar bg-gradient-to-r from-blue-500 to-blue-600 h-2 rounded-full" style="width: 0%" data-width="75%"></div>
+</div>
+</div>
+<div class="skill-item">
+<div class="flex justify-between items-center mb-2">
+<span class="font-medium text-gray-700">C++</span>
+<span class="text-sm text-gray-500">70%</span>
+</div>
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="skill-bar bg-gradient-to-r from-green-500 to-green-600 h-2 rounded-full" style="width: 0%" data-width="70%"></div>
+</div>
+</div>
+<div class="skill-item">
+<div class="flex justify-between items-center mb-2">
+<span class="font-medium text-gray-700">Java</span>
+<span class="text-sm text-gray-500">65%</span>
+</div>
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="skill-bar bg-gradient-to-r from-orange-500 to-orange-600 h-2 rounded-full" style="width: 0%" data-width="65%"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-sm card-hover">
+<h3 class="text-xl font-semibold text-gray-900 mb-6">Web Technologies</h3>
+<div class="space-y-6">
+<div class="skill-item">
+<div class="flex justify-between items-center mb-2">
+<span class="font-medium text-gray-700">HTML</span>
+<span class="text-sm text-gray-500">45%</span>
+</div>
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="skill-bar bg-gradient-to-r from-red-500 to-red-600 h-2 rounded-full" style="width: 0%" data-width="45%"></div>
+</div>
+</div>
+<div class="skill-item">
+<div class="flex justify-between items-center mb-2">
+<span class="font-medium text-gray-700">CSS</span>
+<span class="text-sm text-gray-500">40%</span>
+</div>
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="skill-bar bg-gradient-to-r from-purple-500 to-purple-600 h-2 rounded-full" style="width: 0%" data-width="40%"></div>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h4 class="font-medium text-gray-700 mb-4">Other Skills</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-gray-100 px-3 py-1 rounded-full text-sm text-gray-600">Database Management</span>
+<span class="bg-gray-100 px-3 py-1 rounded-full text-sm text-gray-600">FXML</span>
+<span class="bg-gray-100 px-3 py-1 rounded-full text-sm text-gray-600">System Design</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="projects" class="section-padding bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Projects</h2>
+<p class="text-lg text-gray-600">Showcasing my practical experience in software development</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-gray-50 rounded-xl overflow-hidden card-hover">
+<div class="h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+<img src="https://readdy.ai/api/search-image?query=modern%20pharmacy%20management%20system%20interface%20with%20clean%20design%2C%20medical%20software%20application%2C%20prescription%20management%20dashboard%2C%20healthcare%20technology%2C%20professional%20medical%20interface%20with%20blue%20and%20white%20color%20scheme&width=400&height=300&seq=pharma001&orientation=landscape" alt="Pharmacy Management System" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Java FXML Pharma Order System</h3>
+<p class="text-gray-600 mb-4">
+A comprehensive pharmacy management system built with Java and FXML, featuring order processing, inventory management, and customer data handling capabilities.
+</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Java</span>
+
+<span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">JavaFX</span>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 rounded-xl overflow-hidden card-hover">
+<div class="h-48 bg-gradient-to-br from-green-100 to-green-200 flex items-center justify-center">
+<img src="https://readdy.ai/api/search-image?query=restaurant%20management%20system%20database%20interface%2C%20modern%20restaurant%20POS%20system%2C%20food%20service%20management%20dashboard%2C%20dining%20establishment%20software%2C%20professional%20restaurant%20technology%20with%20warm%20colors%20and%20clean%20design&width=400&height=300&seq=restaurant001&orientation=landscape" alt="Restaurant Management System" class="w-full h-full object-cover object-top">
+</div>
+<div class="p-6">
+<h3 class="text-xl font-semibold text-gray-900 mb-3">Restaurant Management System</h3>
+<p class="text-gray-600 mb-4">
+A database-driven restaurant management solution handling menu management, order processing, staff scheduling, and customer relationship management.
+</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Database</span>
+<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">SQL</span>
+<span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">System Design</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="education" class="section-padding bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Educational Journey</h2>
+<p class="text-lg text-gray-600">My academic background and achievements</p>
+</div>
+<div class="max-w-4xl mx-auto">
+<div class="relative">
+<div class="absolute left-8 top-0 bottom-0 w-0.5 bg-primary"></div>
+<div class="space-y-12">
+<div class="relative flex items-start gap-8">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-graduation-cap-fill text-white text-xl"></i>
+</div>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm flex-1 card-hover">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+<h3 class="text-xl font-semibold text-gray-900">Bachelor of Science in Computer Science Engineering</h3>
+<span class="text-primary font-medium">2022 - Present</span>
+</div>
+<p class="text-gray-600 mb-2">University of Asia Pacific</p>
+<p class="text-gray-500 text-sm">Currently pursuing my undergraduate degree with focus on software development, database management, and system design.</p>
+</div>
+</div>
+<div class="relative flex items-start gap-8">
+<div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-school-fill text-white text-xl"></i>
+</div>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm flex-1 card-hover">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+<h3 class="text-xl font-semibold text-gray-900">Higher Secondary Certificate (HSC)</h3>
+<span class="text-secondary font-medium">2021</span>
+</div>
+<p class="text-gray-600 mb-2">Ideal College, Dhanmondi</p>
+<p class="text-gray-500 text-sm">Completed higher secondary education with focus on science subjects, building foundation for computer science studies.</p>
+</div>
+</div>
+<div class="relative flex items-start gap-8">
+<div class="w-16 h-16 bg-gray-400 rounded-full flex items-center justify-center flex-shrink-0">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-book-fill text-white text-xl"></i>
+</div>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm flex-1 card-hover">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+<h3 class="text-xl font-semibold text-gray-900">Secondary School Certificate (SSC)</h3>
+<span class="text-gray-600 font-medium">2019</span>
+</div>
+<p class="text-gray-600 mb-2">Rayhan School and College</p>
+<p class="text-gray-500 text-sm">Completed secondary education with strong academic performance, laying the groundwork for future studies.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="contact" class="section-padding bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+<p class="text-lg text-gray-600">Let's connect and discuss opportunities</p>
+</div>
+<div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+<div class="space-y-8">
+<div>
+<h3 class="text-2xl font-semibold text-gray-900 mb-6">Contact Information</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-phone-line text-primary"></i>
+</div>
+</div>
+<div>
+<p class="text-sm text-gray-500">Phone</p>
+<p class="text-gray-900 font-medium">01927375303</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-mail-line text-primary"></i>
+</div>
+</div>
+<div>
+<p class="text-sm text-gray-500">Email</p>
+<p class="text-gray-900 font-medium">23101082@uap-bd.edu</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-map-pin-line text-primary"></i>
+</div>
+</div>
+<div>
+<p class="text-sm text-gray-500">Location</p>
+<p class="text-gray-900 font-medium">Dhaka, Bangladesh</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-semibold text-gray-900 mb-4">Follow Me</h4>
+<div class="flex gap-4">
+<a href="https://www.facebook.com/share/1946C5wgdf/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-facebook-fill"></i>
+</div>
+</a>
+<a href="https://www.instagram.com/uday_who?igsh=MWc5dDg0emQ0OXMxYg==" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-instagram-fill"></i>
+</div>
+</a>
+<a href="https://github.com/uday425" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-github-fill"></i>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-gray-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center">
+<h3 class="text-2xl font-bold mb-4">Uday Majumder</h3>
+<p class="text-gray-400 mb-6">Computer Science Engineering Student</p>
+<div class="flex justify-center gap-6 mb-8">
+<a href="https://www.facebook.com/share/1946C5wgdf/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-facebook-fill"></i>
+</div>
+</a>
+<a href="https://www.instagram.com/uday_who?igsh=MWc5dDg0emQ0OXMxYg==" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-instagram-fill"></i>
+</div>
+</a>
+<a href="https://github.com/uday425" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-github-fill"></i>
+</div>
+</a>
+<a href="mailto:23101082@uap-bd.edu" class="text-gray-400 hover:text-white transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-mail-line"></i>
+</div>
+</a>
+</div>
+<div class="border-t border-gray-800 pt-8">
+<p class="text-gray-400 text-sm">© 2024 Uday Majumder. All rights reserved.</p>
+</div>
+</div>
+</div>
+</footer>
+<script id="navigation-script">
+document.addEventListener('DOMContentLoaded', function() {
+const navLinks = document.querySelectorAll('nav a[href^="#"]');
+navLinks.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetSection = document.querySelector(targetId);
+if (targetSection) {
+const offsetTop = targetSection.offsetTop - 80;
+window.scrollTo({
+top: offsetTop,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+<script id="skills-animation-script">
+document.addEventListener('DOMContentLoaded', function() {
+const skillBars = document.querySelectorAll('.skill-bar');
+const animateSkills = () => {
+skillBars.forEach(bar => {
+const targetWidth = bar.getAttribute('data-width');
+bar.style.width = targetWidth;
+});
+};
+const skillsSection = document.getElementById('skills');
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+animateSkills();
+observer.unobserve(entry.target);
+}
+});
+}, { threshold: 0.5 });
+observer.observe(skillsSection);
+});
+</script>
+<script id="mobile-menu-script">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const nav = document.querySelector('nav');
+mobileMenuBtn.addEventListener('click', function() {
+const navLinks = nav.querySelector('.hidden.md\\:flex');
+if (navLinks.classList.contains('hidden')) {
+navLinks.classList.remove('hidden');
+navLinks.classList.add('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'border-t', 'border-gray-100', 'py-4', 'px-6', 'space-y-4', 'md:hidden');
+} else {
+navLinks.classList.add('hidden');
+navLinks.classList.remove('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'border-t', 'border-gray-100', 'py-4', 'px-6', 'space-y-4', 'md:hidden');
+}
+});
+});
+</script>
+</body>
+</html>
